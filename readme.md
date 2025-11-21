@@ -6,7 +6,7 @@ Criado para praticar front-end e aprender mais sobre estilização.
 ---------------------------------------------------------------------------------------------------------------
 
 🎴 Preview do Projeto
-![Preview do projeto](.assets//preview/image.png)
+![Preview do projeto](assets//preview/image.png)
 
 ----------------------------------------------------------------------------------------------------------------
 🚀 Tecnologias Utilizadas
@@ -56,5 +56,6 @@ Criado para praticar front-end e aprender mais sobre estilização.
 1. Clone o repositório  
 ```bash
 git clone https://github.com/seuuser/seurepo.git
+
 
 -------------------------------------------------------------------------------------------------------------------
