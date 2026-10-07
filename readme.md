@@ -39,7 +39,7 @@ Criado para praticar front-end e aprender mais sobre estilização.
 
     ⭐ Título (nome do personagem)
 
-    ✨ Subtítulo (classe, raça etc.)
+    ✨ Subtítulo (informações)
 
     🎀 Botão de ação no final do card
 
